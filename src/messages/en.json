@@ -4,7 +4,7 @@
     "newWorkspace": "+ New Workspace"
   },
   "sidebar": {
-    "agentFlow": "AgentFlow",
+    "agentFlow": "RubyFlow",
     "explore": "Explore",
     "create": "Create",
     "myAgents": "My Agents",
@@ -18,7 +18,7 @@
     "upgradeToPro": "Upgrade to Pro"
   },
   "hero": {
-    "welcome": "Welcome to AgentFlow",
+    "welcome": "Welcome to RubyFlow",
     "subtitle": "Your all-in-one AI Workforce!"
   },
   "agentTypes": {
@@ -38,6 +38,7 @@
     "calendarSync": "Calendar Sync"
   },
   "templates": {
+    "title": "Official Templates",
     "inboundSales": "Inbound Sales",
     "customerSupport": "Customer Support",
     "appointmentSetter": "Appointment Setter",
