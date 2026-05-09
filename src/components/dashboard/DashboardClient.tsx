@@ -5,7 +5,6 @@ import { Sidebar } from "./Sidebar";
 import { Header } from "./Header";
 import { AgentTypeCards } from "./AgentTypeCards";
 import { PromptInput } from "./PromptInput";
-import { TemplateCards } from "./TemplateCards";
 
 interface Translations {
   sidebar: {
@@ -61,7 +60,7 @@ export function DashboardClient({ translations }: { translations: Translations }
 
   return (
     <div
-      className="flex p-4 gap-4 min-h-screen font-sans"
+      className="flex p-4 gap-4 h-screen font-sans overflow-hidden"
       style={{
         background: "linear-gradient(135deg, #f8fafc 0%, #e0e7ff 50%, #f8fafc 100%)",
       }}
@@ -86,7 +85,6 @@ export function DashboardClient({ translations }: { translations: Translations }
           </p>
           <AgentTypeCards translations={{ agentTypes: translations.agentTypes }} />
           <PromptInput translations={{ prompt: translations.prompt }} />
-          <TemplateCards translations={{ templates: translations.templates }} />
         </div>
       </div>
     </div>

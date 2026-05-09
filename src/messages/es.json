@@ -38,7 +38,6 @@
     "calendarSync": "Sincronización de Calendario"
   },
   "templates": {
-    "title": "Plantillas Oficiales",
     "inboundSales": "Ventas Entrantes",
     "customerSupport": "Soporte al Cliente",
     "appointmentSetter": "Agendador de Citas",
