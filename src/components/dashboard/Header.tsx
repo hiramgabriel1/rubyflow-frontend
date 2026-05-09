@@ -4,19 +4,25 @@ import React from "react";
 import { Search, Bell, LayoutGrid } from "lucide-react";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 
-export function Header() {
+interface HeaderProps {
+  translations: {
+    common: { search: string; newWorkspace: string };
+  };
+}
+
+export function Header({ translations }: HeaderProps) {
   return (
     <div className="flex items-center justify-between mb-12 bg-white/60 backdrop-blur-md rounded-2xl p-4 border border-black/5 shadow-sm">
       <div className="flex items-center bg-white shadow-sm rounded-full px-4 py-2 w-96 border border-black/5">
         <Search className="w-[18px] h-[18px] text-light-muted-foreground mr-2" />
         <div className="text-light-muted-foreground text-sm flex-1">
-          Search agents, leads, or tasks...
+          {translations.common.search}
         </div>
       </div>
 
       <div className="flex items-center gap-4">
         <div className="bg-accent-purple/10 text-accent-purple px-4 py-2 rounded-full text-sm font-medium border border-accent-purple/20 cursor-pointer">
-          + New Workspace
+          {translations.common.newWorkspace}
         </div>
         <div className="w-10 h-10 rounded-full bg-white shadow-sm border border-black/5 flex items-center justify-center text-light-muted-foreground cursor-pointer">
           <Bell className="w-[18px] h-[18px]" />

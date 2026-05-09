@@ -1,0 +1,48 @@
+{
+  "common": {
+    "search": "Search agents, leads, or tasks...",
+    "newWorkspace": "+ New Workspace"
+  },
+  "sidebar": {
+    "agentFlow": "AgentFlow",
+    "explore": "Explore",
+    "create": "Create",
+    "myAgents": "My Agents",
+    "projects": "Projects",
+    "callLogs": "Call Logs",
+    "leadsCRM": "Leads CRM",
+    "appointments": "Appointments",
+    "settings": "Settings",
+    "sendFeedback": "Send feedback",
+    "support": "Support",
+    "upgradeToPro": "Upgrade to Pro"
+  },
+  "hero": {
+    "welcome": "Welcome to AgentFlow",
+    "subtitle": "Your all-in-one AI Workforce!"
+  },
+  "agentTypes": {
+    "voiceAgent": "Voice Agent",
+    "chatbot": "Chatbot",
+    "leadGen": "Lead Gen",
+    "scheduling": "Scheduling",
+    "crm": "CRM",
+    "analytics": "Analytics"
+  },
+  "prompt": {
+    "unlockPro": "Unlock more with Pro Plan",
+    "poweredBy": "Powered by AgentCore v2.0",
+    "placeholder": "Example: \"Create a voice agent for real estate lead qualification\"",
+    "webSearch": "Web Search",
+    "knowledgeBase": "Knowledge Base",
+    "calendarSync": "Calendar Sync"
+  },
+  "templates": {
+    "title": "Official Templates",
+    "inboundSales": "Inbound Sales",
+    "customerSupport": "Customer Support",
+    "appointmentSetter": "Appointment Setter",
+    "whatsappBot": "WhatsApp Bot",
+    "igAutoReply": "IG Auto-Reply"
+  }
+}
